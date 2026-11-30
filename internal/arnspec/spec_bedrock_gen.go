@@ -2,7 +2,7 @@
 //
 // Service: bedrock
 // Source: https://servicereference.us-east-1.amazonaws.com/v1/bedrock/bedrock.json
-// Functions: 40
+// Functions: 42
 //
 // Regenerate with: make gen
 
@@ -48,7 +48,9 @@ func init() {
 		{Name: "bedrock_prompt_router", Service: "bedrock", Resource: "prompt-router", Template: "arn:${Partition}:bedrock:${Region}:${Account}:prompt-router/${ResourceId}"},
 		{Name: "bedrock_prompt_version", Service: "bedrock", Resource: "prompt-version", Template: "arn:${Partition}:bedrock:${Region}:${Account}:prompt/${PromptId}:${PromptVersion}"},
 		{Name: "bedrock_provisioned_model", Service: "bedrock", Resource: "provisioned-model", Template: "arn:${Partition}:bedrock:${Region}:${Account}:provisioned-model/${ResourceId}"},
+		{Name: "bedrock_retrieval_instruction", Service: "bedrock", Resource: "retrieval-instruction", Template: "arn:${Partition}:bedrock:${Region}:${Account}:retrieval-instruction/${RetrievalInstructionId}"},
 		{Name: "bedrock_session", Service: "bedrock", Resource: "session", Template: "arn:${Partition}:bedrock:${Region}:${Account}:session/${SessionId}"},
 		{Name: "bedrock_system_tool", Service: "bedrock", Resource: "system-tool", Template: "arn:${Partition}:bedrock::${Account}:system-tool/${ResourceId}"},
+		{Name: "bedrock_trusted_access_program", Service: "bedrock", Resource: "trusted-access-program", Template: "arn:${Partition}:bedrock::aws:trusted-access-program/${ProgramId}"},
 	})
 }

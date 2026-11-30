@@ -11,7 +11,7 @@ package arnspec
 func init() {
 	register([]Spec{
 		{Name: "ram_customer_managed_permission", Service: "ram", Resource: "customer-managed-permission", Template: "arn:${Partition}:ram:${Region}:${Account}:permission/${ResourcePath}"},
-		{Name: "ram_permission", Service: "ram", Resource: "permission", Template: "arn:${Partition}:ram::${Account}:permission/${ResourcePath}"},
+		{Name: "ram_permission", Service: "ram", Resource: "permission", Template: "arn:${Partition}:ram::aws:permission/${ResourcePath}"},
 		{Name: "ram_resource_share", Service: "ram", Resource: "resource-share", Template: "arn:${Partition}:ram:${Region}:${Account}:resource-share/${ResourcePath}"},
 		{Name: "ram_resource_share_invitation", Service: "ram", Resource: "resource-share-invitation", Template: "arn:${Partition}:ram:${Region}:${Account}:resource-share-invitation/${ResourcePath}"},
 	})

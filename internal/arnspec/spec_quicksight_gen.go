@@ -2,7 +2,7 @@
 //
 // Service: quicksight
 // Source: https://servicereference.us-east-1.amazonaws.com/v1/quicksight/quicksight.json
-// Functions: 38
+// Functions: 40
 //
 // Regenerate with: make gen
 
@@ -10,6 +10,7 @@ package arnspec
 
 func init() {
 	register([]Spec{
+		{Name: "quicksight_access_control_application", Service: "quicksight", Resource: "accessControlApplication", Template: "arn:${Partition}:quicksight:${Region}:${Account}:access-control-application/${ResourceId}"},
 		{Name: "quicksight_account", Service: "quicksight", Resource: "account", Template: "arn:${Partition}:quicksight:${Region}:${Account}:account/${ResourceId}"},
 		{Name: "quicksight_actionconnector", Service: "quicksight", Resource: "actionconnector", Template: "arn:${Partition}:quicksight:${Region}:${Account}:action-connector/${ResourceId}"},
 		{Name: "quicksight_agent", Service: "quicksight", Resource: "agent", Template: "arn:${Partition}:quicksight:${Region}:${Account}:agent/${ResourceId}"},
@@ -36,6 +37,7 @@ func init() {
 		{Name: "quicksight_flow", Service: "quicksight", Resource: "flow", Template: "arn:${Partition}:quicksight:${Region}:${Account}:flow/${ResourceId}"},
 		{Name: "quicksight_folder", Service: "quicksight", Resource: "folder", Template: "arn:${Partition}:quicksight:${Region}:${Account}:folder/${ResourceId}"},
 		{Name: "quicksight_group", Service: "quicksight", Resource: "group", Template: "arn:${Partition}:quicksight:${Region}:${Account}:group/${ResourceId}"},
+		{Name: "quicksight_inbound_connector", Service: "quicksight", Resource: "inboundConnector", Template: "arn:${Partition}:quicksight:${Region}:${Account}:inbound-connector/${ResourceId}"},
 		{Name: "quicksight_ingestion", Service: "quicksight", Resource: "ingestion", Template: "arn:${Partition}:quicksight:${Region}:${Account}:dataset/${DatasetId}/ingestion/${ResourceId}"},
 		{Name: "quicksight_knowledge_base", Service: "quicksight", Resource: "knowledgeBase", Template: "arn:${Partition}:quicksight:${Region}:${Account}:knowledge-base/${ResourceId}"},
 		{Name: "quicksight_limits_profile", Service: "quicksight", Resource: "limitsProfile", Template: "arn:${Partition}:quicksight:${Region}:${Account}:limits-profile/${ResourceId}"},

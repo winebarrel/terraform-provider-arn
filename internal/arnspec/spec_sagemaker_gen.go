@@ -2,7 +2,7 @@
 //
 // Service: sagemaker
 // Source: https://servicereference.us-east-1.amazonaws.com/v1/sagemaker/sagemaker.json
-// Functions: 73
+// Functions: 80
 //
 // Regenerate with: make gen
 
@@ -36,8 +36,10 @@ func init() {
 		{Name: "sagemaker_experiment", Service: "sagemaker", Resource: "experiment", Template: "arn:${Partition}:sagemaker:${Region}:${Account}:experiment/${ExperimentName}"},
 		{Name: "sagemaker_experiment_trial", Service: "sagemaker", Resource: "experiment-trial", Template: "arn:${Partition}:sagemaker:${Region}:${Account}:experiment-trial/${TrialName}"},
 		{Name: "sagemaker_experiment_trial_component", Service: "sagemaker", Resource: "experiment-trial-component", Template: "arn:${Partition}:sagemaker:${Region}:${Account}:experiment-trial-component/${TrialComponentName}"},
+		{Name: "sagemaker_extension", Service: "sagemaker", Resource: "extension", Template: "arn:${Partition}:sagemaker:${Region}:${Account}:extension/${ClusterIdentifier}/${ExtensionName}/${ExtensionId}"},
 		{Name: "sagemaker_feature_group", Service: "sagemaker", Resource: "feature-group", Template: "arn:${Partition}:sagemaker:${Region}:${Account}:feature-group/${FeatureGroupName}"},
 		{Name: "sagemaker_flow_definition", Service: "sagemaker", Resource: "flow-definition", Template: "arn:${Partition}:sagemaker:${Region}:${Account}:flow-definition/${FlowDefinitionName}"},
+		{Name: "sagemaker_global_inference_gateway", Service: "sagemaker", Resource: "global-inference-gateway", Template: "arn:${Partition}:sagemaker:${Region}:${Account}:global-inference-gateway/${GlobalInferenceGatewayId}"},
 		{Name: "sagemaker_hub", Service: "sagemaker", Resource: "hub", Template: "arn:${Partition}:sagemaker:${Region}:${Account}:hub/${HubName}"},
 		{Name: "sagemaker_hub_content", Service: "sagemaker", Resource: "hub-content", Template: "arn:${Partition}:sagemaker:${Region}:${Account}:hub-content/${HubName}/${HubContentType}/${HubContentName}"},
 		{Name: "sagemaker_human_loop", Service: "sagemaker", Resource: "human-loop", Template: "arn:${Partition}:sagemaker:${Region}:${Account}:human-loop/${HumanLoopName}"},
@@ -48,8 +50,10 @@ func init() {
 		{Name: "sagemaker_inference_component", Service: "sagemaker", Resource: "inference-component", Template: "arn:${Partition}:sagemaker:${Region}:${Account}:inference-component/${InferenceComponentName}"},
 		{Name: "sagemaker_inference_experiment", Service: "sagemaker", Resource: "inference-experiment", Template: "arn:${Partition}:sagemaker:${Region}:${Account}:inference-experiment/${InferenceExperimentName}"},
 		{Name: "sagemaker_inference_recommendations_job", Service: "sagemaker", Resource: "inference-recommendations-job", Template: "arn:${Partition}:sagemaker:${Region}:${Account}:inference-recommendations-job/${InferenceRecommendationsJobName}"},
+		{Name: "sagemaker_inference_router", Service: "sagemaker", Resource: "inference-router", Template: "arn:${Partition}:sagemaker:${Region}:${Account}:inference-router/${InferenceRouterName}"},
 		{Name: "sagemaker_job", Service: "sagemaker", Resource: "job", Template: "arn:${Partition}:sagemaker:${Region}:${Account}:job/${JobCategory}/${JobName}"},
 		{Name: "sagemaker_labeling_job", Service: "sagemaker", Resource: "labeling-job", Template: "arn:${Partition}:sagemaker:${Region}:${Account}:labeling-job/${LabelingJobName}"},
+		{Name: "sagemaker_leaderboard", Service: "sagemaker", Resource: "leaderboard", Template: "arn:${Partition}:sagemaker:${Region}:${Account}:leaderboard/${LeaderboardName}"},
 		{Name: "sagemaker_lineage_group", Service: "sagemaker", Resource: "lineage-group", Template: "arn:${Partition}:sagemaker:${Region}:${Account}:lineage-group/${LineageGroupName}"},
 		{Name: "sagemaker_mlflow_app", Service: "sagemaker", Resource: "mlflow-app", Template: "arn:${Partition}:sagemaker:${Region}:${Account}:mlflow-app/${MLflowAppId}"},
 		{Name: "sagemaker_mlflow_tracking_server", Service: "sagemaker", Resource: "mlflow-tracking-server", Template: "arn:${Partition}:sagemaker:${Region}:${Account}:mlflow-tracking-server/${MlflowTrackingServerName}"},
@@ -58,6 +62,7 @@ func init() {
 		{Name: "sagemaker_model_card", Service: "sagemaker", Resource: "model-card", Template: "arn:${Partition}:sagemaker:${Region}:${Account}:model-card/${ModelCardName}"},
 		{Name: "sagemaker_model_card_export_job", Service: "sagemaker", Resource: "model-card-export-job", Template: "arn:${Partition}:sagemaker:${Region}:${Account}:model-card/${ModelCardName}/export-job/${ExportJobName}"},
 		{Name: "sagemaker_model_explainability_job_definition", Service: "sagemaker", Resource: "model-explainability-job-definition", Template: "arn:${Partition}:sagemaker:${Region}:${Account}:model-explainability-job-definition/${ModelExplainabilityJobDefinitionName}"},
+		{Name: "sagemaker_model_monitor_config", Service: "sagemaker", Resource: "model-monitor-config", Template: "arn:${Partition}:sagemaker:${Region}:${Account}:model-monitor-config/${ModelMonitorConfigName}"},
 		{Name: "sagemaker_model_package", Service: "sagemaker", Resource: "model-package", Template: "arn:${Partition}:sagemaker:${Region}:${Account}:model-package/${ModelPackageName}"},
 		{Name: "sagemaker_model_package_group", Service: "sagemaker", Resource: "model-package-group", Template: "arn:${Partition}:sagemaker:${Region}:${Account}:model-package-group/${ModelPackageGroupName}"},
 		{Name: "sagemaker_model_quality_job_definition", Service: "sagemaker", Resource: "model-quality-job-definition", Template: "arn:${Partition}:sagemaker:${Region}:${Account}:model-quality-job-definition/${ModelQualityJobDefinitionName}"},
@@ -75,10 +80,12 @@ func init() {
 		{Name: "sagemaker_sagemaker_catalog", Service: "sagemaker", Resource: "sagemaker-catalog", Template: "arn:${Partition}:sagemaker:${Region}:${Account}:sagemaker-catalog/${ResourceCatalogName}"},
 		{Name: "sagemaker_shared_model", Service: "sagemaker", Resource: "shared-model", Template: "arn:${Partition}:sagemaker:${Region}:${Account}:shared-model/${SharedModelId}"},
 		{Name: "sagemaker_shared_model_event", Service: "sagemaker", Resource: "shared-model-event", Template: "arn:${Partition}:sagemaker:${Region}:${Account}:shared-model-event/${EventId}"},
+		{Name: "sagemaker_sm_capacity_reservation", Service: "sagemaker", Resource: "sm-capacity-reservation", Template: "arn:${Partition}:sagemaker:${Region}:${Account}:sm-capacity-reservation/${CapacityReservationId}"},
 		{Name: "sagemaker_space", Service: "sagemaker", Resource: "space", Template: "arn:${Partition}:sagemaker:${Region}:${Account}:space/${DomainId}/${SpaceName}"},
 		{Name: "sagemaker_studio_lifecycle_config", Service: "sagemaker", Resource: "studio-lifecycle-config", Template: "arn:${Partition}:sagemaker:${Region}:${Account}:studio-lifecycle-config/${StudioLifecycleConfigName}"},
 		{Name: "sagemaker_training_job", Service: "sagemaker", Resource: "training-job", Template: "arn:${Partition}:sagemaker:${Region}:${Account}:training-job/${TrainingJobName}"},
 		{Name: "sagemaker_training_plan", Service: "sagemaker", Resource: "training-plan", Template: "arn:${Partition}:sagemaker:${Region}:${Account}:training-plan/${TrainingPlanName}"},
+		{Name: "sagemaker_training_session", Service: "sagemaker", Resource: "training-session", Template: "arn:${Partition}:sagemaker:${Region}:${Account}:training-session/${SessionName}"},
 		{Name: "sagemaker_transform_job", Service: "sagemaker", Resource: "transform-job", Template: "arn:${Partition}:sagemaker:${Region}:${Account}:transform-job/${TransformJobName}"},
 		{Name: "sagemaker_user_profile", Service: "sagemaker", Resource: "user-profile", Template: "arn:${Partition}:sagemaker:${Region}:${Account}:user-profile/${DomainId}/${UserProfileName}"},
 		{Name: "sagemaker_workforce", Service: "sagemaker", Resource: "workforce", Template: "arn:${Partition}:sagemaker:${Region}:${Account}:workforce/${WorkforceName}"},

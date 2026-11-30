@@ -2,7 +2,7 @@
 //
 // Service: rds
 // Source: https://servicereference.us-east-1.amazonaws.com/v1/rds/rds.json
-// Functions: 24
+// Functions: 25
 //
 // Regenerate with: make gen
 
@@ -18,6 +18,7 @@ func init() {
 		{Name: "rds_cluster_pg", Service: "rds", Resource: "cluster-pg", Template: "arn:${Partition}:rds:${Region}:${Account}:cluster-pg:${ClusterParameterGroupName}"},
 		{Name: "rds_cluster_snapshot", Service: "rds", Resource: "cluster-snapshot", Template: "arn:${Partition}:rds:${Region}:${Account}:cluster-snapshot:${ClusterSnapshotName}"},
 		{Name: "rds_db", Service: "rds", Resource: "db", Template: "arn:${Partition}:rds:${Region}:${Account}:db:${DbInstanceName}"},
+		{Name: "rds_db_capacity_reservation", Service: "rds", Resource: "db-capacity-reservation", Template: "arn:${Partition}:rds:${Region}:${Account}:db-capacity-reservation:${DBCapacityReservationIdentifier}"},
 		{Name: "rds_deployment", Service: "rds", Resource: "deployment", Template: "arn:${Partition}:rds:${Region}:${Account}:deployment:${BlueGreenDeploymentIdentifier}"},
 		{Name: "rds_es", Service: "rds", Resource: "es", Template: "arn:${Partition}:rds:${Region}:${Account}:es:${SubscriptionName}"},
 		{Name: "rds_global_cluster", Service: "rds", Resource: "global-cluster", Template: "arn:${Partition}:rds::${Account}:global-cluster:${GlobalCluster}"},

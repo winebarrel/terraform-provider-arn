@@ -2,7 +2,7 @@
 //
 // Service: glue
 // Source: https://servicereference.us-east-1.amazonaws.com/v1/glue/glue.json
-// Functions: 24
+// Functions: 25
 //
 // Regenerate with: make gen
 
@@ -17,6 +17,7 @@ func init() {
 		{Name: "glue_connection_type", Service: "glue", Resource: "connectionType", Template: "arn:${Partition}:glue:${Region}:${Account}:connectionType:${ConnectionTypeName}"},
 		{Name: "glue_crawler", Service: "glue", Resource: "crawler", Template: "arn:${Partition}:glue:${Region}:${Account}:crawler/${CrawlerName}"},
 		{Name: "glue_custom_entity_type", Service: "glue", Resource: "customEntityType", Template: "arn:${Partition}:glue:${Region}:${Account}:customEntityType/${CustomEntityTypeId}"},
+		{Name: "glue_data_quality_evaluation_config", Service: "glue", Resource: "dataQualityEvaluationConfig", Template: "arn:${Partition}:glue:${Region}:${Account}:dataQualityEvaluationConfig/${EvaluationConfigName}"},
 		{Name: "glue_data_quality_ruleset", Service: "glue", Resource: "dataQualityRuleset", Template: "arn:${Partition}:glue:${Region}:${Account}:dataQualityRuleset/${RulesetName}"},
 		{Name: "glue_database", Service: "glue", Resource: "database", Template: "arn:${Partition}:glue:${Region}:${Account}:database/${DatabaseName}"},
 		{Name: "glue_devendpoint", Service: "glue", Resource: "devendpoint", Template: "arn:${Partition}:glue:${Region}:${Account}:devEndpoint/${DevEndpointName}"},

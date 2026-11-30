@@ -2,7 +2,7 @@
 //
 // Service: dynamodb
 // Source: https://servicereference.us-east-1.amazonaws.com/v1/dynamodb/dynamodb.json
-// Functions: 7
+// Functions: 8
 //
 // Regenerate with: make gen
 
@@ -11,6 +11,7 @@ package arnspec
 func init() {
 	register([]Spec{
 		{Name: "dynamodb_backup", Service: "dynamodb", Resource: "backup", Template: "arn:${Partition}:dynamodb:${Region}:${Account}:table/${TableName}/backup/${BackupName}"},
+		{Name: "dynamodb_bulk_operation", Service: "dynamodb", Resource: "bulk-operation", Template: "arn:${Partition}:dynamodb:${Region}:${Account}:bulk-operation/${BulkOperationId}"},
 		{Name: "dynamodb_export", Service: "dynamodb", Resource: "export", Template: "arn:${Partition}:dynamodb:${Region}:${Account}:table/${TableName}/export/${ExportName}"},
 		{Name: "dynamodb_global_table", Service: "dynamodb", Resource: "global-table", Template: "arn:${Partition}:dynamodb::${Account}:global-table/${GlobalTableName}"},
 		{Name: "dynamodb_import", Service: "dynamodb", Resource: "import", Template: "arn:${Partition}:dynamodb:${Region}:${Account}:table/${TableName}/import/${ImportName}"},
