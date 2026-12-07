@@ -2,7 +2,7 @@
 //
 // Service: mgn
 // Source: https://servicereference.us-east-1.amazonaws.com/v1/mgn/mgn.json
-// Functions: 11
+// Functions: 13
 //
 // Regenerate with: make gen
 
@@ -17,6 +17,8 @@ func init() {
 		{Name: "mgn_job_resource", Service: "mgn", Resource: "JobResource", Template: "arn:${Partition}:mgn:${Region}:${Account}:job/${JobID}"},
 		{Name: "mgn_launch_configuration_template_resource", Service: "mgn", Resource: "LaunchConfigurationTemplateResource", Template: "arn:${Partition}:mgn:${Region}:${Account}:launch-configuration-template/${LaunchConfigurationTemplateID}"},
 		{Name: "mgn_network_migration_definition_resource", Service: "mgn", Resource: "NetworkMigrationDefinitionResource", Template: "arn:${Partition}:mgn:${Region}:${Account}:network-migration-definition/${NetworkMigrationDefinitionID}"},
+		{Name: "mgn_remote_source_action_job_resource", Service: "mgn", Resource: "RemoteSourceActionJobResource", Template: "arn:${Partition}:mgn:${Region}:${Account}:remote-source-action-job/${RemoteSourceActionJobID}"},
+		{Name: "mgn_remote_source_action_resource", Service: "mgn", Resource: "RemoteSourceActionResource", Template: "arn:${Partition}:mgn:${Region}:${Account}:remote-source-action/${RemoteSourceActionID}"},
 		{Name: "mgn_replication_configuration_template_resource", Service: "mgn", Resource: "ReplicationConfigurationTemplateResource", Template: "arn:${Partition}:mgn:${Region}:${Account}:replication-configuration-template/${ReplicationConfigurationTemplateID}"},
 		{Name: "mgn_source_server_resource", Service: "mgn", Resource: "SourceServerResource", Template: "arn:${Partition}:mgn:${Region}:${Account}:source-server/${SourceServerID}"},
 		{Name: "mgn_vcenter_client_resource", Service: "mgn", Resource: "VcenterClientResource", Template: "arn:${Partition}:mgn:${Region}:${Account}:vcenter-client/${VcenterClientID}"},

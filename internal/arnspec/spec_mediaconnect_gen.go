@@ -2,7 +2,7 @@
 //
 // Service: mediaconnect
 // Source: https://servicereference.us-east-1.amazonaws.com/v1/mediaconnect/mediaconnect.json
-// Functions: 14
+// Functions: 16
 //
 // Regenerate with: make gen
 
@@ -11,6 +11,7 @@ package arnspec
 func init() {
 	register([]Spec{
 		{Name: "mediaconnect_bridge", Service: "mediaconnect", Resource: "Bridge", Template: "arn:${Partition}:mediaconnect:${Region}:${Account}:bridge:${BridgeId}:${BridgeName}"},
+		{Name: "mediaconnect_destination_endpoint", Service: "mediaconnect", Resource: "DestinationEndpoint", Template: "arn:${Partition}:mediaconnect:${Region}:${Account}:destinationEndpoint:${DestinationEndpointId}"},
 		{Name: "mediaconnect_entitlement", Service: "mediaconnect", Resource: "Entitlement", Template: "arn:${Partition}:mediaconnect:${Region}:${Account}:entitlement:${FlowId}:${EntitlementName}"},
 		{Name: "mediaconnect_flow", Service: "mediaconnect", Resource: "Flow", Template: "arn:${Partition}:mediaconnect:${Region}:${Account}:flow:${FlowId}:${FlowName}"},
 		{Name: "mediaconnect_gateway", Service: "mediaconnect", Resource: "Gateway", Template: "arn:${Partition}:mediaconnect:${Region}:${Account}:gateway:${GatewayId}:${GatewayName}"},
@@ -23,6 +24,7 @@ func init() {
 		{Name: "mediaconnect_router_network_interface", Service: "mediaconnect", Resource: "RouterNetworkInterface", Template: "arn:${Partition}:mediaconnect:${Region}:${Account}:routerNetworkInterface:${RouterNetworkInterfaceId}"},
 		{Name: "mediaconnect_router_output", Service: "mediaconnect", Resource: "RouterOutput", Template: "arn:${Partition}:mediaconnect:${Region}:${Account}:routerOutput:${RouterOutputId}"},
 		{Name: "mediaconnect_source", Service: "mediaconnect", Resource: "Source", Template: "arn:${Partition}:mediaconnect:${Region}:${Account}:source:${SourceId}:${SourceName}"},
+		{Name: "mediaconnect_source_endpoint", Service: "mediaconnect", Resource: "SourceEndpoint", Template: "arn:${Partition}:mediaconnect:${Region}:${Account}:sourceEndpoint:${SourceEndpointId}"},
 		{Name: "mediaconnect_vpc_interface", Service: "mediaconnect", Resource: "VpcInterface", Template: "arn:${Partition}:mediaconnect:${Region}:${Account}:flow:${FlowId}:${FlowName}/vpcInterface/${VpcInterfaceName}"},
 	})
 }

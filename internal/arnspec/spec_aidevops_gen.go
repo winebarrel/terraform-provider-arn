@@ -2,7 +2,7 @@
 //
 // Service: aidevops
 // Source: https://servicereference.us-east-1.amazonaws.com/v1/aidevops/aidevops.json
-// Functions: 6
+// Functions: 7
 //
 // Regenerate with: make gen
 
@@ -10,6 +10,7 @@ package arnspec
 
 func init() {
 	register([]Spec{
+		{Name: "aidevops_access_profile", Service: "aidevops", Resource: "access-profile", Template: "arn:${Partition}:aidevops:${Region}:${Account}:agentspace/${AgentSpaceId}/access-profile/${AccessProfileId}"},
 		{Name: "aidevops_agentspace", Service: "aidevops", Resource: "agentspace", Template: "arn:${Partition}:aidevops:${Region}:${Account}:agentspace/${AgentSpaceId}"},
 		{Name: "aidevops_asset", Service: "aidevops", Resource: "asset", Template: "arn:${Partition}:aidevops:${Region}:${Account}:agentspace/${AgentSpaceId}/asset/${AssetId}"},
 		{Name: "aidevops_associations", Service: "aidevops", Resource: "associations", Template: "arn:${Partition}:aidevops:${Region}:${Account}:agentspace/${AgentSpaceId}/association/${AssociationId}"},

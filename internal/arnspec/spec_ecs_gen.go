@@ -2,7 +2,7 @@
 //
 // Service: ecs
 // Source: https://servicereference.us-east-1.amazonaws.com/v1/ecs/ecs.json
-// Functions: 13
+// Functions: 15
 //
 // Regenerate with: make gen
 
@@ -17,6 +17,8 @@ func init() {
 		{Name: "ecs_daemon_deployment", Service: "ecs", Resource: "daemon-deployment", Template: "arn:${Partition}:ecs:${Region}:${Account}:daemon-deployment/${ClusterName}/${DaemonName}/${DaemonDeploymentId}"},
 		{Name: "ecs_daemon_revision", Service: "ecs", Resource: "daemon-revision", Template: "arn:${Partition}:ecs:${Region}:${Account}:daemon-revision/${ClusterName}/${DaemonName}/${DaemonRevisionId}"},
 		{Name: "ecs_daemon_task_definition", Service: "ecs", Resource: "daemon-task-definition", Template: "arn:${Partition}:ecs:${Region}:${Account}:daemon-task-definition/${DaemonTaskDefinitionFamilyName}:${DaemonTaskDefinitionRevisionNumber}"},
+		{Name: "ecs_gateway", Service: "ecs", Resource: "gateway", Template: "arn:${Partition}:ecs:${Region}:${Account}:gateway/${GatewayName}/${GatewayId}"},
+		{Name: "ecs_gateway_route", Service: "ecs", Resource: "gateway-route", Template: "arn:${Partition}:ecs:${Region}:${Account}:gateway-route/${GatewayName}/${GatewayId}/${RouteId}"},
 		{Name: "ecs_service", Service: "ecs", Resource: "service", Template: "arn:${Partition}:ecs:${Region}:${Account}:service/${ClusterName}/${ServiceName}"},
 		{Name: "ecs_service_deployment", Service: "ecs", Resource: "service-deployment", Template: "arn:${Partition}:ecs:${Region}:${Account}:service-deployment/${ClusterName}/${ServiceName}/${ServiceDeploymentId}"},
 		{Name: "ecs_service_revision", Service: "ecs", Resource: "service-revision", Template: "arn:${Partition}:ecs:${Region}:${Account}:service-revision/${ClusterName}/${ServiceName}/${ServiceRevisionId}"},

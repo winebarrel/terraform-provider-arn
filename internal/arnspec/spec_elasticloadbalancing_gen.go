@@ -2,7 +2,7 @@
 //
 // Service: elasticloadbalancing
 // Source: https://servicereference.us-east-1.amazonaws.com/v1/elasticloadbalancing/elasticloadbalancing.json
-// Functions: 11
+// Functions: 12
 //
 // Regenerate with: make gen
 
@@ -19,6 +19,7 @@ func init() {
 		{Name: "elasticloadbalancing_loadbalancer_app", Service: "elasticloadbalancing", Resource: "loadbalancer/app/", Template: "arn:${Partition}:elasticloadbalancing:${Region}:${Account}:loadbalancer/app/${LoadBalancerName}/${LoadBalancerId}"},
 		{Name: "elasticloadbalancing_loadbalancer_gwy", Service: "elasticloadbalancing", Resource: "loadbalancer/gwy/", Template: "arn:${Partition}:elasticloadbalancing:${Region}:${Account}:loadbalancer/gwy/${LoadBalancerName}/${LoadBalancerId}"},
 		{Name: "elasticloadbalancing_loadbalancer_net", Service: "elasticloadbalancing", Resource: "loadbalancer/net/", Template: "arn:${Partition}:elasticloadbalancing:${Region}:${Account}:loadbalancer/net/${LoadBalancerName}/${LoadBalancerId}"},
+		{Name: "elasticloadbalancing_proxy", Service: "elasticloadbalancing", Resource: "proxy", Template: "arn:${Partition}:elasticloadbalancing:${Region}:${Account}:proxy/${ProxyName}:${ProxyId}"},
 		{Name: "elasticloadbalancing_targetgroup", Service: "elasticloadbalancing", Resource: "targetgroup", Template: "arn:${Partition}:elasticloadbalancing:${Region}:${Account}:targetgroup/${TargetGroupName}/${TargetGroupId}"},
 		{Name: "elasticloadbalancing_truststore", Service: "elasticloadbalancing", Resource: "truststore", Template: "arn:${Partition}:elasticloadbalancing:${Region}:${Account}:truststore/${TrustStoreName}/${TrustStoreId}"},
 	})

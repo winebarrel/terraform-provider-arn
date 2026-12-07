@@ -2,7 +2,7 @@
 //
 // Service: bedrock-agentcore
 // Source: https://servicereference.us-east-1.amazonaws.com/v1/bedrock-agentcore/bedrock-agentcore.json
-// Functions: 33
+// Functions: 35
 //
 // Regenerate with: make gen
 
@@ -11,6 +11,7 @@ package arnspec
 func init() {
 	register([]Spec{
 		{Name: "bedrock_agentcore_ab_test", Service: "bedrock-agentcore", Resource: "ab-test", Template: "arn:${Partition}:bedrock-agentcore:${Region}:${Account}:ab-test/${ABTestId}"},
+		{Name: "bedrock_agentcore_agent_insight_store", Service: "bedrock-agentcore", Resource: "agent-insight-store", Template: "arn:${Partition}:bedrock-agentcore:${Region}:${Account}:agent-insight-store/${AgentInsightStoreId}"},
 		{Name: "bedrock_agentcore_apikeycredentialprovider", Service: "bedrock-agentcore", Resource: "apikeycredentialprovider", Template: "arn:${Partition}:bedrock-agentcore:${Region}:${Account}:token-vault/${TokenVaultId}/apikeycredentialprovider/${Name}"},
 		{Name: "bedrock_agentcore_batch_evaluate", Service: "bedrock-agentcore", Resource: "batch-evaluate", Template: "arn:${Partition}:bedrock-agentcore:${Region}:${Account}:batch-evaluate/${BatchEvaluationId}"},
 		{Name: "bedrock_agentcore_browser", Service: "bedrock-agentcore", Resource: "browser", Template: "arn:${Partition}:bedrock-agentcore:${Region}:aws:browser/${BrowserId}"},
@@ -40,6 +41,7 @@ func init() {
 		{Name: "bedrock_agentcore_runtime", Service: "bedrock-agentcore", Resource: "runtime", Template: "arn:${Partition}:bedrock-agentcore:${Region}:${Account}:runtime/${RuntimeId}"},
 		{Name: "bedrock_agentcore_runtime_endpoint", Service: "bedrock-agentcore", Resource: "runtime-endpoint", Template: "arn:${Partition}:bedrock-agentcore:${Region}:${Account}:runtime/${RuntimeId}/runtime-endpoint/${Name}"},
 		{Name: "bedrock_agentcore_token_vault", Service: "bedrock-agentcore", Resource: "token-vault", Template: "arn:${Partition}:bedrock-agentcore:${Region}:${Account}:token-vault/${TokenVaultId}"},
+		{Name: "bedrock_agentcore_web_answer", Service: "bedrock-agentcore", Resource: "web-answer", Template: "arn:${Partition}:bedrock-agentcore:${Region}:aws:tool/web-answer.v1"},
 		{Name: "bedrock_agentcore_web_search", Service: "bedrock-agentcore", Resource: "web-search", Template: "arn:${Partition}:bedrock-agentcore:${Region}:${Account}:tool/web-search.v1"},
 		{Name: "bedrock_agentcore_workload_identity", Service: "bedrock-agentcore", Resource: "workload-identity", Template: "arn:${Partition}:bedrock-agentcore:${Region}:${Account}:workload-identity-directory/${DirectoryId}/workload-identity/${WorkloadIdentityName}"},
 		{Name: "bedrock_agentcore_workload_identity_directory", Service: "bedrock-agentcore", Resource: "workload-identity-directory", Template: "arn:${Partition}:bedrock-agentcore:${Region}:${Account}:workload-identity-directory/${DirectoryId}"},

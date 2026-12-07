@@ -2,7 +2,7 @@
 //
 // Service: ec2
 // Source: https://servicereference.us-east-1.amazonaws.com/v1/ec2/ec2.json
-// Functions: 114
+// Functions: 115
 //
 // Regenerate with: make gen
 
@@ -16,6 +16,7 @@ func init() {
 		{Name: "ec2_capacity_reservation", Service: "ec2", Resource: "capacity-reservation", Template: "arn:${Partition}:ec2:${Region}:${Account}:capacity-reservation/${CapacityReservationId}"},
 		{Name: "ec2_capacity_reservation_cancellation_quote", Service: "ec2", Resource: "capacity-reservation-cancellation-quote", Template: "arn:${Partition}:ec2:${Region}:${Account}:capacity-reservation-cancellation-quote/${CapacityReservationCancellationQuoteId}"},
 		{Name: "ec2_capacity_reservation_fleet", Service: "ec2", Resource: "capacity-reservation-fleet", Template: "arn:${Partition}:ec2:${Region}:${Account}:capacity-reservation-fleet/${CapacityReservationFleetId}"},
+		{Name: "ec2_capacity_reservation_modification_quote", Service: "ec2", Resource: "capacity-reservation-modification-quote", Template: "arn:${Partition}:ec2:${Region}:${Account}:capacity-reservation-modification-quote/${CapacityReservationModificationQuoteId}"},
 		{Name: "ec2_carrier_gateway", Service: "ec2", Resource: "carrier-gateway", Template: "arn:${Partition}:ec2:${Region}:${Account}:carrier-gateway/${CarrierGatewayId}"},
 		{Name: "ec2_certificate", Service: "ec2", Resource: "certificate", Template: "arn:${Partition}:acm:${Region}:${Account}:certificate/${CertificateId}"},
 		{Name: "ec2_client_vpn_endpoint", Service: "ec2", Resource: "client-vpn-endpoint", Template: "arn:${Partition}:ec2:${Region}:${Account}:client-vpn-endpoint/${ClientVpnEndpointId}"},
