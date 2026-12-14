@@ -2,7 +2,7 @@
 //
 // Service: profile
 // Source: https://servicereference.us-east-1.amazonaws.com/v1/profile/profile.json
-// Functions: 12
+// Functions: 13
 //
 // Regenerate with: make gen
 
@@ -16,6 +16,7 @@ func init() {
 		{Name: "profile_event_streams", Service: "profile", Resource: "event-streams", Template: "arn:${Partition}:profile:${Region}:${Account}:domains/${DomainName}/event-streams/${EventStreamName}"},
 		{Name: "profile_event_triggers", Service: "profile", Resource: "event-triggers", Template: "arn:${Partition}:profile:${Region}:${Account}:domains/${DomainName}/event-triggers/${EventTriggerName}"},
 		{Name: "profile_integrations", Service: "profile", Resource: "integrations", Template: "arn:${Partition}:profile:${Region}:${Account}:domains/${DomainName}/integrations/${Uri}"},
+		{Name: "profile_intents", Service: "profile", Resource: "intents", Template: "arn:${Partition}:profile:${Region}:${Account}:domains/${DomainName}/intents/${IntentDomain}"},
 		{Name: "profile_layouts", Service: "profile", Resource: "layouts", Template: "arn:${Partition}:profile:${Region}:${Account}:domains/${DomainName}/layouts/${LayoutDefinitionName}"},
 		{Name: "profile_object_types", Service: "profile", Resource: "object-types", Template: "arn:${Partition}:profile:${Region}:${Account}:domains/${DomainName}/object-types/${ObjectTypeName}"},
 		{Name: "profile_recommender_filters", Service: "profile", Resource: "recommender-filters", Template: "arn:${Partition}:profile:${Region}:${Account}:domains/${DomainName}/recommender-filters/${RecommenderFilterName}"},

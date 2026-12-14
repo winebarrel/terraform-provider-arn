@@ -2,7 +2,7 @@
 //
 // Service: iam
 // Source: https://servicereference.us-east-1.amazonaws.com/v1/iam/iam.json
-// Functions: 15
+// Functions: 17
 //
 // Regenerate with: make gen
 
@@ -25,5 +25,7 @@ func init() {
 		{Name: "iam_server_certificate", Service: "iam", Resource: "server-certificate", Template: "arn:${Partition}:iam::${Account}:server-certificate/${CertificateNameWithPath}"},
 		{Name: "iam_sms_mfa", Service: "iam", Resource: "sms-mfa", Template: "arn:${Partition}:iam::${Account}:sms-mfa/${MfaTokenIdWithPath}"},
 		{Name: "iam_user", Service: "iam", Resource: "user", Template: "arn:${Partition}:iam::${Account}:user/${UserNameWithPath}"},
+		{Name: "iam_workload_identity_provider", Service: "iam", Resource: "workload-identity-provider", Template: "arn:${Partition}:iam::${AccountOrOrganizationId}:workload-identity-provider/${WorkloadIdentityProviderName}"},
+		{Name: "iam_workload_identity_template", Service: "iam", Resource: "workload-identity-template", Template: "arn:${Partition}:iam::${AccountOrOrganizationId}:workload-identity-template/${WorkloadIdentityTemplateName}"},
 	})
 }

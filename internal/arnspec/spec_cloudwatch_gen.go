@@ -2,7 +2,7 @@
 //
 // Service: cloudwatch
 // Source: https://servicereference.us-east-1.amazonaws.com/v1/cloudwatch/cloudwatch.json
-// Functions: 24
+// Functions: 23
 //
 // Regenerate with: make gen
 
@@ -19,7 +19,6 @@ func init() {
 		{Name: "cloudwatch_dataset", Service: "cloudwatch", Resource: "dataset", Template: "arn:${Partition}:cloudwatch:${Region}:${Account}:dataset/${DatasetId}"},
 		{Name: "cloudwatch_domain", Service: "cloudwatch", Resource: "domain", Template: "arn:${Partition}:cloudwatch:${Region}:${Account}:domain/${DomainId}"},
 		{Name: "cloudwatch_experiment", Service: "cloudwatch", Resource: "experiment", Template: "arn:${Partition}:cloudwatch:${Region}:${Account}:experiment/${ExperimentId}"},
-		{Name: "cloudwatch_ingestion_endpoint", Service: "cloudwatch", Resource: "ingestion-endpoint", Template: "arn:${Partition}:cloudwatch:${Region}:${Account}:ingestion-endpoint/${IngestionEndpointName}/${IngestionEndpointId}"},
 		{Name: "cloudwatch_insight_rule", Service: "cloudwatch", Resource: "insight-rule", Template: "arn:${Partition}:cloudwatch:${Region}:${Account}:insight-rule/${InsightRuleName}"},
 		{Name: "cloudwatch_integration", Service: "cloudwatch", Resource: "integration", Template: "arn:${Partition}:cloudwatch:${Region}:${Account}:integration/${IntegrationId}"},
 		{Name: "cloudwatch_lookup", Service: "cloudwatch", Resource: "lookup", Template: "arn:${Partition}:cloudwatch:${Region}:${Account}:lookup/${LookupName}/${LookupId}"},

@@ -2,7 +2,7 @@
 //
 // Service: rds
 // Source: https://servicereference.us-east-1.amazonaws.com/v1/rds/rds.json
-// Functions: 25
+// Functions: 30
 //
 // Regenerate with: make gen
 
@@ -11,12 +11,17 @@ package arnspec
 func init() {
 	register([]Spec{
 		{Name: "rds_auto_backup", Service: "rds", Resource: "auto-backup", Template: "arn:${Partition}:rds:${Region}:${Account}:auto-backup:${DbInstanceAutomatedBackupId}"},
+		{Name: "rds_branch", Service: "rds", Resource: "branch", Template: "arn:${Partition}:rds:${Region}:${Account}:branch:${DbClusterResourceId}/${BranchResourceId}"},
 		{Name: "rds_cev", Service: "rds", Resource: "cev", Template: "arn:${Partition}:rds:${Region}:${Account}:cev:${Engine}/${EngineVersion}/${CustomDbEngineVersionId}"},
 		{Name: "rds_cluster", Service: "rds", Resource: "cluster", Template: "arn:${Partition}:rds:${Region}:${Account}:cluster:${DbClusterInstanceName}"},
 		{Name: "rds_cluster_auto_backup", Service: "rds", Resource: "cluster-auto-backup", Template: "arn:${Partition}:rds:${Region}:${Account}:cluster-auto-backup:${DbClusterAutomatedBackupId}"},
 		{Name: "rds_cluster_endpoint", Service: "rds", Resource: "cluster-endpoint", Template: "arn:${Partition}:rds:${Region}:${Account}:cluster-endpoint:${DbClusterEndpoint}"},
+		{Name: "rds_cluster_group", Service: "rds", Resource: "cluster-group", Template: "arn:${Partition}:rds:${Region}:${Account}:cluster-group:${DbClusterGroupResourceId}"},
+		{Name: "rds_cluster_group_auto_backup", Service: "rds", Resource: "cluster-group-auto-backup", Template: "arn:${Partition}:rds:${Region}:${Account}:cluster-group-auto-backup:${DbClusterGroupAutomatedBackupId}"},
+		{Name: "rds_cluster_group_snapshot", Service: "rds", Resource: "cluster-group-snapshot", Template: "arn:${Partition}:rds:${Region}:${Account}:cluster-group-snapshot:${DbClusterGroupSnapshotResourceId}"},
 		{Name: "rds_cluster_pg", Service: "rds", Resource: "cluster-pg", Template: "arn:${Partition}:rds:${Region}:${Account}:cluster-pg:${ClusterParameterGroupName}"},
 		{Name: "rds_cluster_snapshot", Service: "rds", Resource: "cluster-snapshot", Template: "arn:${Partition}:rds:${Region}:${Account}:cluster-snapshot:${ClusterSnapshotName}"},
+		{Name: "rds_data_group", Service: "rds", Resource: "data-group", Template: "arn:${Partition}:rds:${Region}:${Account}:data-group:${DataGroupId}"},
 		{Name: "rds_db", Service: "rds", Resource: "db", Template: "arn:${Partition}:rds:${Region}:${Account}:db:${DbInstanceName}"},
 		{Name: "rds_db_capacity_reservation", Service: "rds", Resource: "db-capacity-reservation", Template: "arn:${Partition}:rds:${Region}:${Account}:db-capacity-reservation:${DBCapacityReservationIdentifier}"},
 		{Name: "rds_deployment", Service: "rds", Resource: "deployment", Template: "arn:${Partition}:rds:${Region}:${Account}:deployment:${BlueGreenDeploymentIdentifier}"},
