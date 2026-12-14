@@ -68,8 +68,9 @@ is one implementation and as many instances as there are resource types.
 An ARN is `arn:partition:service:region:account:resource`. Fields are
 identified by counting separators, not by the placeholder name AWS used: the
 account field is `${Account}` in most templates but `${AccountId}` in chime,
-datasync and sso, `${ManagementAccountId}` in account and `${VpcOwnerAccount}`
-in kafka. The partition, region and account fields come from the
+datasync and sso, `${ManagementAccountId}` in account, `${VpcOwnerAccount}`
+in kafka and `${AccountOrOrganizationId}` in iam's workload identity
+resources. The partition, region and account fields come from the
 configuration; everything else is a function argument.
 
 `TestGeneratedPlaceholderPositions` pins that correspondence across every

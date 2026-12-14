@@ -258,8 +258,17 @@ func fetchAll(client *http.Client, index []indexEntry) []serviceDoc {
 	return docs
 }
 
+// arnService returns the service field of an ARN template, the third of its
+// colon-separated fields.
+func arnService(tmpl string) string {
+	f := strings.SplitN(tmpl, ":", 4)
+	if len(f) < 4 {
+		return ""
+	}
+	return f[2]
+}
+
 func build(docs []serviceDoc) ([]entry, error) {
-	var entries []entry
 	seen := map[string]entry{}
 
 	for _, d := range docs {
@@ -285,15 +294,31 @@ func build(docs []serviceDoc) ([]entry, error) {
 				}
 				e := entry{Name: name, Service: d.Name, Resource: r.Name, Template: tmpl}
 				if prev, dup := seen[name]; dup {
-					return nil, fmt.Errorf("duplicate function name %q: %s/%s and %s/%s",
-						name, prev.Service, prev.Resource, e.Service, e.Resource)
+					// A service sometimes lists another service's resource
+					// under a prefixed name: bedrock carries
+					// "agentcore-gateway", whose ARN is bedrock-agentcore's
+					// "gateway". Both snake-case to the same name and build
+					// the same ARN, so they are one function, credited to
+					// the service the ARN itself names. The same name with
+					// a different template is a real conflict.
+					if prev.Template != e.Template {
+						return nil, fmt.Errorf("duplicate function name %q: %s/%s and %s/%s",
+							name, prev.Service, prev.Resource, e.Service, e.Resource)
+					}
+					if arnService(e.Template) == e.Service {
+						seen[name] = e
+					}
+					continue
 				}
 				seen[name] = e
-				entries = append(entries, e)
 			}
 		}
 	}
 
+	entries := make([]entry, 0, len(seen))
+	for _, e := range seen {
+		entries = append(entries, e)
+	}
 	sort.Slice(entries, func(i, j int) bool { return entries[i].Name < entries[j].Name })
 
 	// Every template must parse, and a function whose name or arguments would
