@@ -199,8 +199,10 @@ provider::arn::s3_object("my-bucket", "*", { partition = "*" })
 
 A field is identified by its position, not by what AWS named the placeholder.
 The account field is `${Account}` in most templates, `${AccountId}` in chime,
-datasync and sso, `${ManagementAccountId}` in account and `${VpcOwnerAccount}`
-in kafka. All of them come from the configuration:
+datasync and sso, `${ManagementAccountId}` in account, `${VpcOwnerAccount}`
+in kafka and `${AccountOrOrganizationId}` in iam's workload identity
+resources. All of them come from the configuration, so those iam functions
+build the account form of the ARN, not the organization one:
 
 ```hcl
 provider::arn::chime_meeting("m1")

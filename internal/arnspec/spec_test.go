@@ -327,10 +327,11 @@ func TestGeneratedPlaceholderPositions(t *testing.T) {
 		2: {"Vendor": true},
 		3: {"Region": true},
 		4: {
-			"Account":             true,
-			"AccountId":           true,
-			"ManagementAccountId": true,
-			"VpcOwnerAccount":     true,
+			"Account":                 true,
+			"AccountId":               true,
+			"AccountOrOrganizationId": true,
+			"ManagementAccountId":     true,
+			"VpcOwnerAccount":         true,
 		},
 	}
 

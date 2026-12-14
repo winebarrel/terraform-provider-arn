@@ -68,8 +68,9 @@ func Parse(s *Spec) error {
 	// A placeholder is classified by the ARN field it sits in, not by what
 	// the feed calls it. The feed is not consistent about the names: the
 	// account field is ${Account} in most templates but ${AccountId} in
-	// chime, datasync and sso, ${ManagementAccountId} in account and
-	// ${VpcOwnerAccount} in kafka. Going by position covers all of them, and
+	// chime, datasync and sso, ${ManagementAccountId} in account,
+	// ${VpcOwnerAccount} in kafka and ${AccountOrOrganizationId} in iam's
+	// workload identity resources. Going by position covers all of them, and
 	// it does not mistake the ${AccountId} that organizations and sso put in
 	// the resource part for the account field.
 	//
