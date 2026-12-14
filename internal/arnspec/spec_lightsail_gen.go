@@ -2,7 +2,7 @@
 //
 // Service: lightsail
 // Source: https://servicereference.us-east-1.amazonaws.com/v1/lightsail/lightsail.json
-// Functions: 19
+// Functions: 18
 //
 // Regenerate with: make gen
 
@@ -25,7 +25,6 @@ func init() {
 		{Name: "lightsail_instance_snapshot", Service: "lightsail", Resource: "InstanceSnapshot", Template: "arn:${Partition}:lightsail:${Region}:${Account}:InstanceSnapshot/${Id}"},
 		{Name: "lightsail_key_pair", Service: "lightsail", Resource: "KeyPair", Template: "arn:${Partition}:lightsail:${Region}:${Account}:KeyPair/${Id}"},
 		{Name: "lightsail_load_balancer", Service: "lightsail", Resource: "LoadBalancer", Template: "arn:${Partition}:lightsail:${Region}:${Account}:LoadBalancer/${Id}"},
-		{Name: "lightsail_load_balancer_tls_certificate", Service: "lightsail", Resource: "LoadBalancerTlsCertificate", Template: "arn:${Partition}:lightsail:${Region}:${Account}:LoadBalancerTlsCertificate/${Id}"},
 		{Name: "lightsail_relational_database", Service: "lightsail", Resource: "RelationalDatabase", Template: "arn:${Partition}:lightsail:${Region}:${Account}:RelationalDatabase/${Id}"},
 		{Name: "lightsail_relational_database_snapshot", Service: "lightsail", Resource: "RelationalDatabaseSnapshot", Template: "arn:${Partition}:lightsail:${Region}:${Account}:RelationalDatabaseSnapshot/${Id}"},
 		{Name: "lightsail_static_ip", Service: "lightsail", Resource: "StaticIp", Template: "arn:${Partition}:lightsail:${Region}:${Account}:StaticIp/${Id}"},
