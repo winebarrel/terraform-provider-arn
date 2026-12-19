@@ -46,7 +46,7 @@ jobs:
       # run, so CI will not run on it. These steps stand in for it, and run
       # before the pull request is opened so a feed change that breaks
       # something shows up here.
-      - uses: golangci/golangci-lint-action@v9
+      - uses: golangci/golangci-lint-action@v10.0.0
         if: steps.diff.outputs.changed == 'true'
       - name: Vet
         if: steps.diff.outputs.changed == 'true'
