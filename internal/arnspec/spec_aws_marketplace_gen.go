@@ -2,7 +2,7 @@
 //
 // Service: aws-marketplace
 // Source: https://servicereference.us-east-1.amazonaws.com/v1/aws-marketplace/aws-marketplace.json
-// Functions: 21
+// Functions: 22
 //
 // Regenerate with: make gen
 
@@ -24,6 +24,7 @@ func init() {
 		{Name: "aws_marketplace_listing", Service: "aws-marketplace", Resource: "Listing", Template: "arn:${Partition}:aws-marketplace:::catalog/${CatalogName}/listing/${ListingId}"},
 		{Name: "aws_marketplace_offer", Service: "aws-marketplace", Resource: "Offer", Template: "arn:${Partition}:aws-marketplace:::catalog/${CatalogName}/offer/${OfferId}"},
 		{Name: "aws_marketplace_offer_set", Service: "aws-marketplace", Resource: "OfferSet", Template: "arn:${Partition}:aws-marketplace:::catalog/${CatalogName}/offerSet/${OfferSetId}"},
+		{Name: "aws_marketplace_principal_offer", Service: "aws-marketplace", Resource: "PrincipalOffer", Template: "arn:${Partition}:aws-marketplace:::catalog/${CatalogName}/principalOffer/${PrincipalOfferId}"},
 		{Name: "aws_marketplace_product", Service: "aws-marketplace", Resource: "Product", Template: "arn:${Partition}:aws-marketplace:::catalog/${CatalogName}/product/${ProductId}"},
 		{Name: "aws_marketplace_purchase_option", Service: "aws-marketplace", Resource: "PurchaseOption", Template: "arn:${Partition}:aws-marketplace:::catalog/${CatalogName}/purchaseOption/${PurchaseOptionId}"},
 		{Name: "aws_marketplace_seller_dashboard", Service: "aws-marketplace", Resource: "SellerDashboard", Template: "arn:${Partition}:aws-marketplace::${Account}:${Catalog}/ReportingData/${FactTable}/Dashboard/${DashboardName}"},

@@ -2,7 +2,7 @@
 //
 // Service: mediatailor
 // Source: https://servicereference.us-east-1.amazonaws.com/v1/mediatailor/mediatailor.json
-// Functions: 7
+// Functions: 8
 //
 // Regenerate with: make gen
 
@@ -11,6 +11,7 @@ package arnspec
 func init() {
 	register([]Spec{
 		{Name: "mediatailor_channel", Service: "mediatailor", Resource: "channel", Template: "arn:${Partition}:mediatailor:${Region}:${Account}:channel/${ChannelName}"},
+		{Name: "mediatailor_function", Service: "mediatailor", Resource: "function", Template: "arn:${Partition}:mediatailor:${Region}:${Account}:function/${FunctionId}"},
 		{Name: "mediatailor_live_source", Service: "mediatailor", Resource: "liveSource", Template: "arn:${Partition}:mediatailor:${Region}:${Account}:liveSource/${SourceLocationName}/${LiveSourceName}"},
 		{Name: "mediatailor_playback_configuration", Service: "mediatailor", Resource: "playbackConfiguration", Template: "arn:${Partition}:mediatailor:${Region}:${Account}:playbackConfiguration/${ResourceId}"},
 		{Name: "mediatailor_prefetch_schedule", Service: "mediatailor", Resource: "prefetchSchedule", Template: "arn:${Partition}:mediatailor:${Region}:${Account}:prefetchSchedule/${ResourceId}"},

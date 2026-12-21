@@ -2,7 +2,7 @@
 //
 // Service: securityhub
 // Source: https://servicereference.us-east-1.amazonaws.com/v1/securityhub/securityhub.json
-// Functions: 10
+// Functions: 12
 //
 // Regenerate with: make gen
 
@@ -20,5 +20,7 @@ func init() {
 		{Name: "securityhub_hub", Service: "securityhub", Resource: "hub", Template: "arn:${Partition}:securityhub:${Region}:${Account}:hub/default"},
 		{Name: "securityhub_hubv2", Service: "securityhub", Resource: "hubv2", Template: "arn:${Partition}:securityhub:${Region}:${Account}:hubv2/${HubV2Id}"},
 		{Name: "securityhub_product", Service: "securityhub", Resource: "product", Template: "arn:${Partition}:securityhub:${Region}:${Account}:product/${Company}/${ProductId}"},
+		{Name: "securityhub_provider_deployment", Service: "securityhub", Resource: "provider-deployment", Template: "arn:${Partition}:securityhub:${Region}:${Account}:provider-deployment/${DeploymentId}"},
+		{Name: "securityhub_provider_tenant", Service: "securityhub", Resource: "provider-tenant", Template: "arn:${Partition}:securityhub:${Region}:${Account}:provider-tenant/${TenantId}"},
 	})
 }
